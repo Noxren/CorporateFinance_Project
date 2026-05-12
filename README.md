@@ -35,6 +35,7 @@ The repository includes an **Ordinary Least Squares (OLS)** regression analysis 
 ## Final Allocation Summary
 
 Asset | Ticker | Weight | Amount | Role
+----- | ------ | ------ | ------ | ------
 **HSBC Sterling ESG Liquidity Fund** | `0P0001MN1F.L` | **60.41%** | £242m | Liquidity & ESG Alignment
 **iShares UK Gilts 0-5yr UCITS ETF** | `IGLS.L` | **28.46%** | £114m | Government-backed Stability
 **iShares € Corp Bond 1-5yr (GBP Hedged)** | `IE1G.L` | **11.12%** | £44m | Yield Enhancement (Hedged)
